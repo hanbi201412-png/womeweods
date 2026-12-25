@@ -1,0 +1,132 @@
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .game-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 32px 24px;
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .time-modes {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .mode-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .mode-btn.active {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: #0f172a;
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 24px;
+      font-size: 18px;
+    }
+
+    .click-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    #clickBtn {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: none;
+      background: radial-gradient(circle at top, #38bdf8, #0284c7);
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 10px 0 #0369a1, 0 18px 28px rgba(2, 132, 199, 0.45);
+      transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.2s ease;
+    }
+
+    #clickBtn:active:not(:disabled) {
+      transform: translateY(7px) scale(0.96);
+      box-shadow: 0 3px 0 #0369a1, 0 8px 14px rgba(2, 132, 199, 0.35);
+    }
+
+    #clickBtn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      box-shadow: 0 6px 0 #334155;
+      background: #64748b;
+    }
+
+    #resultText {
+      min-height: 28px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #4ade80;
+      margin-bottom: 18px;
+    }
+
+    #resetBtn {
+      padding: 10px 24px;
+      border-radius: 10px;
+      border: 1px solid #475569;
+      background: #334155;
+      color: #f8fafc;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    #resetBtn:hover {
+      background: #475569;
+    }
+
+    .records {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1px solid #334155;
+      display: flex;
+      justify-content: space-around;
+      font-size: 15px;
+      color: #cbd5e1;
+    }
